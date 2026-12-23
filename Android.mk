@@ -5,6 +5,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),AGo-64)
+ifeq ($(TARGET_DEVICE),X6525B)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
 endif
