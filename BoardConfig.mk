@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/infinix/AGo-64
+DEVICE_PATH := device/infinix/X6525B
 
 # A/B
 AB_OTA_UPDATER := true
@@ -41,7 +41,7 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 TARGET_KERNEL_CONFIG := AGo-64_defconfig
-TARGET_KERNEL_SOURCE := kernel/infinix/AGo-64
+TARGET_KERNEL_SOURCE := kernel/infinix/X6525B
 
 # Kernel - prebuilt
 TARGET_FORCE_PREBUILT_KERNEL := true
@@ -90,4 +90,4 @@ BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
 # Inherit the proprietary files
-include vendor/infinix/AGo-64/BoardConfigVendor.mk
+include vendor/infinix/X6525B/BoardConfigVendor.mk
